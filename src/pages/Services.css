@@ -189,3 +189,78 @@
 .service-btn:hover {
     background-color: #b50f17;
 }
+
+@media (max-width: 768px) {
+  .services-page {
+    padding: 32px 16px;
+  }
+
+  .services-header {
+    margin-bottom: 28px;
+  }
+
+  .services-header h1 {
+    font-size: 28px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 30px;
+  }
+
+  .service-card {
+    padding: 20px;
+  }
+
+  .service-card h3 {
+    font-size: 20px;
+  }
+
+  .service-cta {
+    padding: 20px;
+  }
+
+  .service-cta h2 {
+    font-size: 22px;
+  }
+
+  .service-cta-premium {
+    flex-direction: column;
+    margin-top: 28px;
+  }
+
+  .service-cta-content {
+    padding: 24px 20px;
+    width: 100%;
+  }
+
+  .service-cta-content h2 {
+    font-size: 24px;
+  }
+
+  .service-subtext {
+    font-size: 16px;
+  }
+
+  .service-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .service-btn-now,
+  .service-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .service-phone {
+    text-align: center;
+  }
+
+  .service-cta-image {
+    width: 100%;
+    height: 220px;
+  }
+}

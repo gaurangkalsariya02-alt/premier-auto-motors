@@ -135,3 +135,49 @@
   color: #bbbbbb;
   font-size: 14px;
 }
+
+@media (max-width: 768px) {
+  .finance-page {
+    padding: 32px 16px;
+  }
+
+  .finance-header {
+    margin-bottom: 28px;
+  }
+
+  .finance-header h1 {
+    font-size: 28px;
+  }
+
+  .finance-box {
+    flex-direction: column;
+    padding: 20px;
+    gap: 24px;
+    margin-bottom: 28px;
+  }
+
+  .finance-inputs {
+    gap: 16px;
+  }
+
+  .finance-result {
+    padding: 20px;
+  }
+
+  .result-item h2 {
+    font-size: 24px;
+  }
+
+  .result-item p {
+    font-size: 16px;
+  }
+
+  .finance-info {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .info-card {
+    padding: 18px;
+  }
+}
