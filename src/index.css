@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  header, nav, .navbar {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 10px !important;
+    padding: 12px 10px !important;
+  }
+
+  nav ul, .nav-links, .navbar ul {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    padding: 0 !important;
+  }
+
+  .cars-grid, .car-grid, .inventory-grid, .cards-grid, .grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  .car-card, .card {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  .contact-main {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 20px !important;
+  }
+
+  .contact-form-card {
+    width: 100% !important;
+  }
+
+  footer, .footer-content {
+    flex-direction: column !important;
+    text-align: center !important;
+    gap: 20px !important;
+  }
+}
