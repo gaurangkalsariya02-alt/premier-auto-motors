@@ -63,11 +63,11 @@ function Footer() {
           </div>
           <div className="contact-row">
             <span className="contact-badge">📞</span>
-            <span>+91 98765 43210</span>
+            <span>+91 9023157913</span>
           </div>
           <div className="contact-row">
             <span className="contact-badge">✉️</span>
-            <span>info@premierautomotors.com</span>
+            <span>gaurangkalsariya02@gmail.com</span>
           </div>
           <div className="contact-row">
             <span className="contact-badge">🕒</span>

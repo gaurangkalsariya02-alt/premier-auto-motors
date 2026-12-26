@@ -21,7 +21,7 @@ function Contact() {
         <div className="info-card">
           <div className="info-badge"><GrLocation size={96} /></div>
           <div>
-            <h3>Our Location</h3>
+            <h3>Location</h3>
             <p>Dumas Road, Surat, Gujarat</p>
           </div>
         </div>
@@ -29,16 +29,16 @@ function Contact() {
         <div className="info-card">
           <div className="info-badge"><IoCallSharp size={96} /></div>
           <div>
-            <h3>Call Us</h3>
-            <p>+91 98765 43210</p>
+            <h3>Call</h3>
+            <p>+91 9023157913</p>
           </div>
         </div>
 
         <div className="info-card">
           <div className="info-badge"><TfiEmail size={96} /></div>
           <div>
-            <h3>Email Us</h3>
-            <p>info@premierautomotors.com</p>
+            <h3>Email</h3>
+            <p>gaurangkalsariya02@gmail.com</p>
           </div>
         </div>
       </div>
@@ -74,7 +74,7 @@ function Contact() {
         </form>
 
         <div className="contact-car-image">
-          <img src="/images/home1.jpg" alt="Red Sports Car" />
+          <img src="/images/home9.jpg" alt="Red Sports Car" />
         </div>
       </div>
 

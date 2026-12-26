@@ -25,11 +25,13 @@ function Navbar() {
         <Link to="/services">Services</Link>
         <Link to="/about">About Us</Link>
         <Link to="/contact">Contact</Link>
+        <Link to="/admin">Admin</Link>
+        <Link to="/login">Login</Link>
       </nav>
 
       <div className="nav-right">
         <span className="phone"><FaPhoneAlt />
-             (123) 456-7890</span>
+             9023157913</span>
         <Link to="/contact" className="btn-red">
           <SlCalender />
  Book a Test Drive

@@ -1,0 +1,52 @@
+.admin-page{
+    background-color: #0b0b0b;
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 40px 55px;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #262626;
+    padding-bottom: 16px;
+}
+
+.admin-header h1 span {
+    color: #e50914;
+}
+
+.admin-header p {
+    color: #bbbbbb;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.admin-stats-card {
+    background-color: #141414;
+    border: 1px solid #262626;
+    border-top: 3px solid #e50914;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.admin-stats-card h3 {
+    font-size: 28px;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.admin-stats-card p {
+    color: #aaaaaa;
+    font-size: 13px;
+}
+
